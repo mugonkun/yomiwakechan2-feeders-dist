@@ -2,8 +2,8 @@
   "name": "FeederMirrativ",
   "note": null,
   "v": 1,
-  "version": "0.96.06",
-  "builtAt": "2026-11-10T17:11:06Z",
-  "sha256": "9769a56504107e70b4b8f1b25997339d08271d2ee5604bf23d1bbbcc36fec143",
-  "zipUrl": "https://github.com/mugonkun/yomiwakechan2-feeders-dist/releases/download/feeder-FeederMirrativ-v0.96.06/yomiwakechan2-FeederMirrativ-0.96.06.zip"
+  "version": "0.96.07",
+  "builtAt": "2026-12-23T06:54:56Z",
+  "sha256": "4814b1c70867566d630148e8c3c3117a3be468dec8fd34f2a277c9a3763ef634",
+  "zipUrl": "https://github.com/mugonkun/yomiwakechan2-feeders-dist/releases/download/feeder-FeederMirrativ-v0.96.07/yomiwakechan2-FeederMirrativ-0.96.07.zip"
 }

@@ -2,8 +2,8 @@
   "name": "FeederMixch",
   "note": null,
   "v": 1,
-  "version": "0.96.06",
-  "builtAt": "2026-11-10T17:11:02Z",
-  "sha256": "9208c9b68e022da69b6ca07faa840a4efefada97ae54acacf9f3adfe727abf4e",
-  "zipUrl": "https://github.com/mugonkun/yomiwakechan2-feeders-dist/releases/download/feeder-FeederMixch-v0.96.06/yomiwakechan2-FeederMixch-0.96.06.zip"
+  "version": "0.96.07",
+  "builtAt": "2026-12-23T06:54:46Z",
+  "sha256": "08ff1c748c37167bc05e7ef3b5a5bf34187c64c5a4b0903d5a79adf657faad8c",
+  "zipUrl": "https://github.com/mugonkun/yomiwakechan2-feeders-dist/releases/download/feeder-FeederMixch-v0.96.07/yomiwakechan2-FeederMixch-0.96.07.zip"
 }

@@ -2,8 +2,8 @@
   "name": "FeederTwitch",
   "note": null,
   "v": 1,
-  "version": "0.96.07",
-  "builtAt": "2026-11-10T17:10:49Z",
-  "sha256": "2acd6f05d046c8f079b42b37a1ac4070b9dc43ea5c78e8a3f341e9a97bf51583",
-  "zipUrl": "https://github.com/mugonkun/yomiwakechan2-feeders-dist/releases/download/feeder-FeederTwitch-v0.96.07/yomiwakechan2-FeederTwitch-0.96.07.zip"
+  "version": "0.96.08",
+  "builtAt": "2026-12-23T06:54:15Z",
+  "sha256": "a617d8074001b72cb545a0f5e784929b526b72edcd8622ccbb6ea10f365a1f33",
+  "zipUrl": "https://github.com/mugonkun/yomiwakechan2-feeders-dist/releases/download/feeder-FeederTwitch-v0.96.08/yomiwakechan2-FeederTwitch-0.96.08.zip"
 }

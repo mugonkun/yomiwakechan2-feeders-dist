@@ -2,8 +2,8 @@
   "name": "FeederWhowatch",
   "note": null,
   "v": 1,
-  "version": "0.96.06",
-  "builtAt": "2026-11-10T17:11:09Z",
-  "sha256": "69a17edca58a92401a8c667272d2385ae8548dc1cc7b72bd3adcd4a5f3e77116",
-  "zipUrl": "https://github.com/mugonkun/yomiwakechan2-feeders-dist/releases/download/feeder-FeederWhowatch-v0.96.06/yomiwakechan2-FeederWhowatch-0.96.06.zip"
+  "version": "0.96.07",
+  "builtAt": "2026-12-23T06:55:05Z",
+  "sha256": "84ac3fa47f0c83c765df7a99ce177dc05032a6e812895f7b9ac729d85ba1436c",
+  "zipUrl": "https://github.com/mugonkun/yomiwakechan2-feeders-dist/releases/download/feeder-FeederWhowatch-v0.96.07/yomiwakechan2-FeederWhowatch-0.96.07.zip"
 }

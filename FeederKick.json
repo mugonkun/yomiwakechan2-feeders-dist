@@ -2,8 +2,8 @@
   "name": "FeederKick",
   "note": null,
   "v": 1,
-  "version": "0.96.06",
-  "builtAt": "2026-11-10T17:10:58Z",
-  "sha256": "b4a60a451a6780814035ecd23d3afe00a1b00bf788871c9abc00cf298eea22e4",
-  "zipUrl": "https://github.com/mugonkun/yomiwakechan2-feeders-dist/releases/download/feeder-FeederKick-v0.96.06/yomiwakechan2-FeederKick-0.96.06.zip"
+  "version": "0.96.07",
+  "builtAt": "2026-12-23T06:54:37Z",
+  "sha256": "54b17cd13eb1841cc5f18edbbde2e43dfcaacc46e170e8dc9cefc345f7a8fadd",
+  "zipUrl": "https://github.com/mugonkun/yomiwakechan2-feeders-dist/releases/download/feeder-FeederKick-v0.96.07/yomiwakechan2-FeederKick-0.96.07.zip"
 }

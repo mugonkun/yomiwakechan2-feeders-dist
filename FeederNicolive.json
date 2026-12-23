@@ -2,8 +2,8 @@
   "name": "FeederNicolive",
   "note": null,
   "v": 1,
-  "version": "0.96.07",
-  "builtAt": "2026-11-10T17:10:53Z",
-  "sha256": "87ce4f293a8717da5c001976a9e9f4682eff70a408409367bcb6cfc56d65ad55",
-  "zipUrl": "https://github.com/mugonkun/yomiwakechan2-feeders-dist/releases/download/feeder-FeederNicolive-v0.96.07/yomiwakechan2-FeederNicolive-0.96.07.zip"
+  "version": "0.96.08",
+  "builtAt": "2026-12-23T06:54:25Z",
+  "sha256": "6a42e362b3b1f5f376ffd76910a8ce7873fe38cfc7016aca35a47d9a2b7c74d0",
+  "zipUrl": "https://github.com/mugonkun/yomiwakechan2-feeders-dist/releases/download/feeder-FeederNicolive-v0.96.08/yomiwakechan2-FeederNicolive-0.96.08.zip"
 }

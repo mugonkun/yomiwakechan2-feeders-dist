@@ -2,8 +2,8 @@
   "name": "FeederYoutube",
   "note": null,
   "v": 1,
-  "version": "0.96.16",
-  "builtAt": "2026-11-10T17:10:41Z",
-  "sha256": "3cb9a1dd0a5c1b7a7b06c4d09717a8585ef6fb2be0edbd92f4372ff6c13702ef",
-  "zipUrl": "https://github.com/mugonkun/yomiwakechan2-feeders-dist/releases/download/feeder-FeederYoutube-v0.96.16/yomiwakechan2-FeederYoutube-0.96.16.zip"
+  "version": "0.96.17",
+  "builtAt": "2026-12-23T06:53:56Z",
+  "sha256": "222d4d76abbf4dd30b1c36f9d121a71145b3f24e047e541c3602f6db89c6bc8b",
+  "zipUrl": "https://github.com/mugonkun/yomiwakechan2-feeders-dist/releases/download/feeder-FeederYoutube-v0.96.17/yomiwakechan2-FeederYoutube-0.96.17.zip"
 }

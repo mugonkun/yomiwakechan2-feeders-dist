@@ -2,8 +2,8 @@
   "name": "FeederTwicasBrowser",
   "note": null,
   "v": 1,
-  "version": "0.96.07",
-  "builtAt": "2026-11-13T05:26:11Z",
-  "sha256": "5b22866583f4f9bd16d38648ca0bbbe2746cbb6ed0702bf426faeba87b07f58c",
-  "zipUrl": "https://github.com/mugonkun/yomiwakechan2-feeders-dist/releases/download/feeder-FeederTwicasBrowser-v0.96.07/yomiwakechan2-FeederTwicasBrowser-0.96.07.zip"
+  "version": "0.96.08",
+  "builtAt": "2026-12-23T06:53:46Z",
+  "sha256": "2cf895fbd05dc6c01c4969c6d3b70897011bbff4d7bead54c3447df9becf9589",
+  "zipUrl": "https://github.com/mugonkun/yomiwakechan2-feeders-dist/releases/download/feeder-FeederTwicasBrowser-v0.96.08/yomiwakechan2-FeederTwicasBrowser-0.96.08.zip"
 }

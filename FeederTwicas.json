@@ -2,8 +2,8 @@
   "name": "FeederTwicas",
   "note": null,
   "v": 1,
-  "version": "0.96.19",
-  "builtAt": "2026-12-23T06:53:26Z",
-  "sha256": "f6d3b8f1a2e8f6bf011edd6c09f9ca3f64e02cf588c07673cc5a168e24a50cae",
-  "zipUrl": "https://github.com/mugonkun/yomiwakechan2-feeders-dist/releases/download/feeder-FeederTwicas-v0.96.19/yomiwakechan2-FeederTwicas-0.96.19.zip"
+  "version": "0.96.20",
+  "builtAt": "2026-12-27T16:38:40Z",
+  "sha256": "a04bcb3f6990c1d9df5493ad440c4f45dc3795c6f2a1ffecdf2c3689097959a4",
+  "zipUrl": "https://github.com/mugonkun/yomiwakechan2-feeders-dist/releases/download/feeder-FeederTwicas-v0.96.20/yomiwakechan2-FeederTwicas-0.96.20.zip"
 }
